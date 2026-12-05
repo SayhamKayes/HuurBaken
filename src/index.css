@@ -1,0 +1,232 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-alabaster: #f7f5f0;
+  --color-parchment: #efece4;
+  --color-stone-border: #dfd9cd;
+  --color-pine: #142620;
+  --color-pine-light: #1e382f;
+  --color-pine-deep: #0d1a16;
+  --color-brass: #b89146;
+  --color-brass-light: #d5b470;
+  --color-brass-soft: #f2ead8;
+  --color-ink: #161a18;
+  --color-muted: #535c56;
+  --color-danger: #b42318;
+  --color-danger-bg: #fef3f2;
+  --color-success: #166534;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-alabaster);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--color-alabaster);
+    color: var(--color-ink);
+    line-height: 1.6;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-serif);
+    letter-spacing: -0.015em;
+  }
+
+  /* High-contrast accessible focus ring */
+  :where(a:any-link, button, input, select, textarea, summary, [tabindex]):focus-visible {
+    outline: 3px solid var(--color-brass);
+    outline-offset: 3px;
+  }
+
+  /* Prevent iOS auto-zoom and keep touch targets generous */
+  input,
+  select,
+  textarea {
+    font: inherit;
+    font-size: max(1rem, 1em);
+  }
+}
+
+/* Always-hidden accessible utility for custom radio/checkbox inputs & honeypots */
+.visually-hidden-input {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+  pointer-events: none;
+}
+
+/* Skip link utility — stays hidden until keyboard focused */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Deferred form validation styling (:user-invalid + fallback) */
+.hb-input {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  border: 1.5px solid #c9c2b4;
+  background-color: #ffffff;
+  color: var(--color-ink);
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hb-input:hover:not(:disabled) {
+  border-color: #8f8878;
+}
+
+.hb-input:focus {
+  border-color: var(--color-pine);
+  box-shadow: 0 0 0 3px rgba(20, 38, 32, 0.12);
+  outline: none;
+}
+
+.hb-input:is(:user-invalid, .user-invalid-fallback, [aria-invalid="true"]) {
+  border-color: var(--color-danger);
+  background-color: var(--color-danger-bg);
+}
+
+.hb-input:is(:user-valid, .user-valid-fallback):not(:placeholder-shown) {
+  border-color: #2f6f4e;
+}
+
+@media (pointer: coarse) {
+  .hb-input {
+    min-height: 52px;
+  }
+}
+
+/* Native <dialog> modal scroll containment & backdrop */
+dialog.hb-dialog {
+  margin: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  max-width: min(94vw, 34rem);
+  width: 100%;
+  max-height: 92dvh;
+  overflow: visible;
+}
+
+dialog.hb-dialog[open] {
+  display: grid;
+}
+
+dialog.hb-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.hb-dialog::backdrop {
+  background: rgba(13, 26, 22, 0.68);
+  backdrop-filter: blur(6px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Native <details> FAQ accordion with modern intrinsic-size animation */
+.hb-accordion details {
+  border-bottom: 1px solid var(--color-stone-border);
+}
+
+.hb-accordion summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  cursor: pointer;
+  padding-block: 1.35rem;
+  min-height: 56px;
+  font-weight: 500;
+  color: var(--color-pine);
+  transition: color 0.2s ease;
+}
+
+.hb-accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+.hb-accordion summary::before {
+  content: "";
+  inline-size: 1.125rem;
+  block-size: 1.125rem;
+  flex-shrink: 0;
+  background-color: var(--color-brass);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E")
+    no-repeat center / contain;
+  rotate: -90deg;
+}
+
+.hb-accordion details[open] > summary::before {
+  rotate: 0deg;
+}
+
+.hb-accordion details::details-content {
+  interpolate-size: allow-keywords;
+  overflow: clip;
+  contain: layout;
+}
+
+.hb-accordion details:not([open])::details-content {
+  block-size: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hb-accordion summary::before {
+    transition: rotate 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .hb-accordion details::details-content {
+    transition: block-size, content-visibility, display;
+    transition-duration: 0.32s;
+    transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+    transition-behavior: allow-discrete;
+  }
+}
+
+/* Subtle architectural editorial grain overlay */
+.bg-architectural-grid {
+  background-image: linear-gradient(to right, rgba(20, 38, 32, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 38, 32, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+

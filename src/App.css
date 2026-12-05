@@ -1,0 +1,11 @@
+/* Component-scoped enhancements and print/selection defaults */
+::selection {
+  background-color: rgba(184, 145, 70, 0.26);
+  color: #142620;
+}
+
+.editorial-rule {
+  height: 1px;
+  background: linear-gradient(90deg, rgba(184, 145, 70, 0.6), rgba(20, 38, 32, 0.12) 65%, transparent);
+}
+
