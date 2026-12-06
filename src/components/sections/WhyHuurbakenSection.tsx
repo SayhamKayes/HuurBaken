@@ -22,7 +22,7 @@ export function WhyHuurbakenSection() {
         <div className="mt-14 grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
           {t.why.pillars.map((pillar, idx) => (
             <Reveal key={pillar.number} delay={idx * 0.08}>
-              <article className="group h-full rounded-2xl border border-stone-border bg-white p-7 sm:p-9 transition-all duration-300 hover:border-brass/60 hover:shadow-[0_18px_40px_rgba(20,38,32,0.08)] flex flex-col justify-between">
+              <article className="group h-full rounded-2xl border border-stone-border bg-white p-7 sm:p-9 transition-all duration-300 hover:border-brass/60 hover:shadow-[0_18px_40px_rgba(15,45,78,0.1)] flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between gap-4">
                     <span className="font-display text-3xl font-semibold text-brass">

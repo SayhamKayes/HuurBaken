@@ -49,7 +49,7 @@ export function Navbar({ onOpenCallback }: NavbarProps) {
     <header
       className={`sticky top-0 z-40 transition-all duration-300 ${
         scrolled
-          ? 'bg-alabaster/92 backdrop-blur-md border-b border-stone-border/90 shadow-[0_6px_28px_rgba(20,38,32,0.06)]'
+          ? 'bg-alabaster/92 backdrop-blur-md border-b border-stone-border/90 shadow-[0_6px_28px_rgba(15,45,78,0.08)]'
           : 'bg-alabaster/80 backdrop-blur-sm border-b border-transparent'
       }`}
     >

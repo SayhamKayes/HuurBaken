@@ -43,7 +43,7 @@ export function CaseStudiesSection({ acquisitions }: CaseStudiesSectionProps) {
 
             return (
               <Reveal key={item.slug} delay={idx * 0.09} className="h-full">
-                <article className="group h-full rounded-2xl border border-stone-border bg-white overflow-hidden flex flex-col justify-between shadow-xs hover:shadow-[0_20px_44px_rgba(20,38,32,0.1)] transition-all duration-300">
+                <article className="group h-full rounded-2xl border border-stone-border bg-white overflow-hidden flex flex-col justify-between shadow-xs hover:shadow-[0_20px_44px_rgba(15,45,78,0.12)] transition-all duration-300">
                   <div>
                     <div className="relative aspect-[4/3] overflow-hidden bg-parchment">
                       <img

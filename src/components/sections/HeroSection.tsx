@@ -128,7 +128,7 @@ export function HeroSection({ metrics }: HeroSectionProps) {
               className="hidden sm:block absolute -inset-3 rounded-[2rem] border border-brass/30 pointer-events-none"
             />
 
-            <div className="relative overflow-hidden rounded-3xl bg-pine shadow-[0_24px_60px_rgba(20,38,32,0.18)] aspect-[4/3] sm:aspect-[16/11]">
+            <div className="relative overflow-hidden rounded-3xl bg-pine shadow-[0_24px_60px_rgba(15,45,78,0.22)] aspect-[4/3] sm:aspect-[16/11]">
               <motion.img
                 src={heroBuilding}
                 alt={

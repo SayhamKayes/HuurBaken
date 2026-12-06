@@ -1,20 +1,22 @@
 @import "tailwindcss";
 
 @theme {
-  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
-  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  /* Real-Estate Prestige Typography: Playfair Display (Headings) + DM Sans (Body & UI) */
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
 
-  --color-alabaster: #f7f5f0;
-  --color-parchment: #efece4;
-  --color-stone-border: #dfd9cd;
-  --color-pine: #142620;
-  --color-pine-light: #1e382f;
-  --color-pine-deep: #0d1a16;
-  --color-brass: #b89146;
-  --color-brass-light: #d5b470;
-  --color-brass-soft: #f2ead8;
-  --color-ink: #161a18;
-  --color-muted: #535c56;
+  /* HuurBaken Logo-Matched Brand Palette (Maritime Navy + Beacon Amber/Gold) */
+  --color-alabaster: #f8f9fb;
+  --color-parchment: #eef2f6;
+  --color-stone-border: #d8e0ea;
+  --color-pine: #0f2d4e;
+  --color-pine-light: #183e68;
+  --color-pine-deep: #091d34;
+  --color-brass: #d87e2a;
+  --color-brass-light: #e8a33d;
+  --color-brass-soft: #fdf3e4;
+  --color-ink: #0d1b2a;
+  --color-muted: #4f6072;
   --color-danger: #b42318;
   --color-danger-bg: #fef3f2;
   --color-success: #166534;
@@ -101,19 +103,19 @@
   min-height: 48px;
   padding: 0.75rem 1rem;
   border-radius: 0.75rem;
-  border: 1.5px solid #c9c2b4;
+  border: 1.5px solid #c5d0de;
   background-color: #ffffff;
   color: var(--color-ink);
   transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .hb-input:hover:not(:disabled) {
-  border-color: #8f8878;
+  border-color: #8ea3ba;
 }
 
 .hb-input:focus {
   border-color: var(--color-pine);
-  box-shadow: 0 0 0 3px rgba(20, 38, 32, 0.12);
+  box-shadow: 0 0 0 3px rgba(15, 45, 78, 0.14);
   outline: none;
 }
 
@@ -123,7 +125,7 @@
 }
 
 .hb-input:is(:user-valid, .user-valid-fallback):not(:placeholder-shown) {
-  border-color: #2f6f4e;
+  border-color: #1f6f54;
 }
 
 @media (pointer: coarse) {
@@ -153,7 +155,7 @@ dialog.hb-dialog:modal {
 }
 
 dialog.hb-dialog::backdrop {
-  background: rgba(13, 26, 22, 0.68);
+  background: rgba(9, 29, 52, 0.7);
   backdrop-filter: blur(6px);
   overflow: hidden;
   overscroll-behavior: contain;
@@ -219,14 +221,13 @@ dialog.hb-dialog::backdrop {
   }
 }
 
-/* Subtle architectural editorial grain overlay */
+/* Subtle architectural editorial grid matched to Maritime Navy */
 .bg-architectural-grid {
-  background-image: linear-gradient(to right, rgba(20, 38, 32, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(20, 38, 32, 0.045) 1px, transparent 1px);
+  background-image: linear-gradient(to right, rgba(15, 45, 78, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 45, 78, 0.045) 1px, transparent 1px);
   background-size: 64px 64px;
 }
 
 .tabular-nums {
   font-variant-numeric: tabular-nums;
 }
-

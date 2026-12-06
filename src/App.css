@@ -1,11 +1,10 @@
-/* Component-scoped enhancements and print/selection defaults */
+/* Component-scoped enhancements and selection defaults matched to HuurBaken logo */
 ::selection {
-  background-color: rgba(184, 145, 70, 0.26);
-  color: #142620;
+  background-color: rgba(216, 126, 42, 0.22);
+  color: #0f2d4e;
 }
 
 .editorial-rule {
-  height: 1px;
-  background: linear-gradient(90deg, rgba(184, 145, 70, 0.6), rgba(20, 38, 32, 0.12) 65%, transparent);
+  height: 2px;
+  background: linear-gradient(90deg, #d87e2a, #e8a33d 45%, rgba(15, 45, 78, 0.14) 75%, transparent);
 }
-

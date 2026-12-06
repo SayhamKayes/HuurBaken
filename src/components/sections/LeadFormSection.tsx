@@ -306,7 +306,7 @@ export function LeadFormSection() {
 
           {/* Right column: Multi-step Intake Wizard */}
           <div className="lg:col-span-7">
-            <div className="rounded-3xl border border-stone-border bg-white p-6 sm:p-10 shadow-[0_24px_56px_rgba(20,38,32,0.08)]">
+            <div className="rounded-3xl border border-stone-border bg-white p-6 sm:p-10 shadow-[0_24px_56px_rgba(15,45,78,0.1)]">
               {submission?.status === 'success' ? (
                 <motion.div
                   initial={prefersReducedMotion ? false : { opacity: 0, scale: 0.98 }}

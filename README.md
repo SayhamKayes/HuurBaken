@@ -2,7 +2,7 @@
 
 > **Bilingual (`NL` / `EN`), responsive, editorial real-estate web application for Huurbaken** — a fictional German direct-acquisition company that buys rented homes and multi-family buildings directly from property owners.
 
-Designed around a timeless **modern-classic European architectural aesthetic** (Deep Pine, Warm Alabaster, and Architectural Brass) with fluid **Framer Motion** animations, strict accessibility standards, and a high-converting 3-step property owner intake flow.
+Designed around a timeless **modern-classic European architectural aesthetic** harmonized directly with the **HuurBaken** lighthouse-and-homes logo (**Maritime Navy `#0F2D4E`**, **Beacon Amber `#D87E2A`**, **Beacon Gold `#E8A33D`**, and **Ivory Snow `#F8F9FB`**) with fluid **Framer Motion** animations, strict accessibility standards, and a high-converting 3-step property owner intake flow.
 
 ---
 
@@ -37,7 +37,30 @@ flowchart TD
 | **Animations** | Framer Motion `12` | Parallax hero, staggered editorial reveals, animated counters, `layoutId` language pill, directional step transitions (`reducedMotion="user"`) |
 | **Routing** | React Router DOM `7.5` | Multi-page SPA navigation with scroll restoration |
 | **Icons** | `lucide-react` | Crisp architectural UI icons |
-| **Typography** | Cormorant Garamond + Plus Jakarta Sans | Classic European editorial serif paired with modern sans-serif |
+| **Typography** | **Playfair Display** + **DM Sans** | Luxury real-estate editorial serif paired with crisp geometric UI sans-serif |
+
+---
+
+## Brand Identity (Typography & Logo-Matched Colors)
+
+### Typography
+- **Display & Headings:** `Playfair Display` (Google Fonts — weights `500`, `600`, `700` + Italic `400`, `500`, `600`) — Classic European real-estate editorial authority.
+- **Body, Forms & UI Numbers:** `DM Sans` (Google Fonts — weights `400`, `500`, `600`, `700`) — Clean geometric legibility matching the HuurBaken logo wordmark.
+
+### Color Palette (Extracted from `logo.png`)
+| Role | Name | Hex Code | Usage |
+| :--- | :--- | :--- | :--- |
+| **Primary Brand** | Maritime Navy | `#0F2D4E` | Headings, primary buttons, dark sections, footer |
+| **Primary Hover** | Harbour Navy | `#183E68` | Hover states, elevated dark cards |
+| **Deep Surface** | Midnight Navy | `#091D34` | Modal backdrops, deep contrast panels |
+| **Primary Accent** | Beacon Amber | `#D87E2A` | Eyebrows, italic hero highlights, icons, focus rings |
+| **Accent Glow** | Sunlit Beacon Gold | `#E8A33D` | Accent CTAs & highlights on dark navy backgrounds |
+| **Soft Highlight** | Warm Beacon Tint | `#FDF3E4` | Soft badges, timeframe pills, disclaimer callouts |
+| **Page Canvas** | Ivory Snow | `#F8F9FB` | Primary light background |
+| **Secondary Surface** | Harbour Mist | `#EEF2F6` | Alternating editorial sections & comparison tables |
+| **Border** | Harbour Stone | `#D8E0EA` | Card borders, dividers, input outlines |
+| **Primary Text** | Deep Slate Ink | `#0D1B2A` | Body copy and form values |
+| **Secondary Text** | Harbour Slate | `#4F6072` | Captions, hints, metadata |
 
 ---
 
@@ -58,9 +81,9 @@ flowchart TD
 ```text
 Frontend/
 ├── public/
-│   └── favicon.svg
+│   └── favicon.png
 ├── src/
-│   ├── assets/                  # Custom architectural imagery (hero, Hamburg, Munich, office)
+│   ├── assets/                  # Official logo.png, favicon.png & architectural imagery
 │   ├── components/
 │   │   ├── common/              # Logo, LanguageSwitch, Reveal, AnimatedCounter
 │   │   ├── layout/              # Sticky Navbar + mobile drawer, Footer
